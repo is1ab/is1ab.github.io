@@ -98,7 +98,12 @@ export const YuericMemberPage = () => {
 			title: "HITCON CTF 2026",
 			result: "Player Name: HackerS1r1ab, Rank: 12/1541",
 			datetime: "2026/10/23 ~ 2026/10/25",
-		}
+		},
+        {
+			title: "AIS3 EOF 2027 (初賽)",
+			result: "Team Name: ntut_is1ab, Rank: 27/78",
+			datetime: "2026/12/19 ~ 2026/12/21",
+		},
 
     ]
     const participates: MemberParticipateType[] = [
